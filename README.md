@@ -62,4 +62,4 @@ Every free lookup previews independent citations, field percentiles, and citing 
 - **Citation Evidence Report ($49 -> $34.30):** https://buy.stripe.com/7sYdRa5TDgxndZHfxk67S0p?prefilled_promo_code=VISA30&client_reference_id=github_talent_visa
 - **Complete USCIS & Tenure Bundle ($149 -> $104.30):** https://buy.stripe.com/9B66oI95Pa8Z3l398W67S0q?prefilled_promo_code=VISA30&client_reference_id=github_talent_visa
 - **10-Client Law Firm Pass ($499 -> $349.30):** https://buy.stripe.com/00w9AUci1ftjdZH5WK67S0r?prefilled_promo_code=VISA30&client_reference_id=github_talent_visa
-- **Frontier Pro Monthly ($19/mo -> $13.30/mo):** https://buy.stripe.com/bJe8wQ6XHch7cVD84S67S0n?prefilled_promo_code=VISA30&client_reference_id=github_talent_visa
+- **Frontier Pro Monthly ($19/mo -> $13.30/mo):** https://buy.stripe.com/3cI8wQeq9bd36xf3OC67S0t?prefilled_promo_code=VISA30&client_reference_id=github_talent_visa
