@@ -1,6 +1,6 @@
 # 2027 International Talent Visa & USCIS AAO Citation Benchmarks (OpenAlex / ORCID)
 
-Open, reproducible reference data and citation-evidence benchmarks compiled by [Frontier](https://frontierresearch.co) (`frontierresearch.co`) for researchers, engineers, and immigration teams preparing **US EB-1A, O-1A, EB-2 NIW**, **UK Global Talent Visa (Stage 1)**, **France Passeport Talent**, **Austria Red-White-Red**, **UAE Golden Visa**, and **Q1 2027 grant/conference dossiers**.
+Open, reproducible reference data and citation-evidence benchmarks compiled by [Frontier](https://frontierresearch.co) (`frontierresearch.co`) for researchers, engineers, and immigration teams preparing **US EB-1A, O-1A, EB-2 NIW**, **UK Global Talent Visa (Stage 1)**, **France Passeport Talent**, **Austria Citizenship for Exceptional Achievements (Science)**, **UAE Golden Visa**, and **Q1 2027 grant/conference dossiers**.
 
 - **License:** CC BY 4.0
 - **Zenodo DataCite DOIs (indexed by OpenAIRE EU):**
