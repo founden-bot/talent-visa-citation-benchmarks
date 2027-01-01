@@ -55,11 +55,13 @@ Key recurring citation-evidence defects documented in 2026 AAO decisions:
 
 ---
 
-## 4. Direct Audit-Ready Exhibit Checkout (30% Reader Discount: `VISA30`)
+## 4. Citation reports and weekly updates
 
-Every free lookup previews independent citations, field percentiles, and citing countries on screen. For printable PDF, Word, and CSV exhibit packets with automated full-career co-author exclusion and documented OpenAlex cohort methodology, use code `VISA30` (30% off):
+[Preview your citation record for free](https://frontierresearch.co/check/citations?promo=VISA30&item=report&via=github_talent_visa&utm_source=github_talent_visa&utm_medium=partner&utm_campaign=jan2027-partner-unlock). Check that the right papers appear under your name before choosing a report.
 
-- **Citation Evidence Report ($49 -> $34.30):** https://buy.stripe.com/7sYdRa5TDgxndZHfxk67S0p?prefilled_promo_code=VISA30&client_reference_id=github_talent_visa
-- **Complete USCIS & Tenure Bundle ($149 -> $104.30):** https://buy.stripe.com/9B66oI95Pa8Z3l398W67S0q?prefilled_promo_code=VISA30&client_reference_id=github_talent_visa
-- **10-Client Law Firm Pass ($499 -> $349.30):** https://buy.stripe.com/00w9AUci1ftjdZH5WK67S0r?prefilled_promo_code=VISA30&client_reference_id=github_talent_visa
-- **Frontier Pro Monthly ($19/mo -> $13.30/mo):** https://buy.stripe.com/3cI8wQeq9bd36xf3OC67S0t?prefilled_promo_code=VISA30&client_reference_id=github_talent_visa
+These links apply the reader code `VISA30`. Check the discount and total on Stripe before paying. Prices are in US dollars.
+
+- [Citation Evidence Report](https://frontierresearch.co/pro?promo=VISA30&item=report&via=github_talent_visa&utm_source=github_talent_visa&utm_medium=partner&utm_campaign=jan2027-partner-unlock#plans) costs **$34.30** once (regularly $49). See which papers cite your work after excluding co-authors.
+- [Complete Citation Evidence Bundle](https://frontierresearch.co/pro?promo=VISA30&item=bundle&via=github_talent_visa&utm_source=github_talent_visa&utm_medium=partner&utm_campaign=jan2027-partner-unlock#plans) costs **$104.30** once (regularly $149). It includes the full set of exhibits and a CSV of citing papers.
+- [10-client Firm Pass](https://frontierresearch.co/pro?promo=VISA30&item=pass&via=github_talent_visa&utm_source=github_talent_visa&utm_medium=partner&utm_campaign=jan2027-partner-unlock#plans) costs **$349.30** once (regularly $499) for ten Complete Bundles. Assign each report or bundle within 12 months of purchase.
+- [Frontier Pro monthly](https://frontierresearch.co/pro?promo=VISA30&item=monthly&via=github_talent_visa&utm_source=github_talent_visa&utm_medium=partner&utm_campaign=jan2027-partner-unlock#plans) tracks changes to your record each week. The discount covers **the first paid month at $13.30**. Pro then renews at **$19 a month** until canceled. Eligible new subscribers get a 14-day free trial.
